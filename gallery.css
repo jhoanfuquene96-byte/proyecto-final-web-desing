@@ -1,0 +1,38 @@
+body{
+		margin: 2%;
+		background-color: #fcfcfc;
+    background-image: url('https://static.wikia.nocookie.net/pokemanga/images/4/4f/Kanto.jpeg/revision/latest?cb=20240725165321');
+    background-size: cover;
+  }
+#image{
+    line-height:650px;
+		width: 300px;
+    height: 300px;
+    border-radius: 50%;
+		border:5px solid black;
+		margin:0 auto;
+    background-color: #f60808;
+    background-image: url('');
+    background-repeat: no-repeat;
+    color:#090909;
+    text-align: center;
+    background-size: 100%;
+    margin-bottom:45px;
+    font-size: 150%;
+}
+.preview{
+		width:11%;
+		margin-left:14%;
+    border: 3px solid black;
+    filter: brightness(0);
+    cursor: pointer;
+}
+img{
+		width:95%;
+}
+
+footer{
+    background-color: cornsilk;
+    font-style: oblique;
+    color: unset;
+}
